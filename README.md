@@ -1,5 +1,8 @@
 [![downloads](https://img.shields.io/npm/dm/@openbnb/mcp-server-airbnb)](https://www.npmjs.com/package/@openbnb/mcp-server-airbnb)
 
+# Note: I have made some code changes so that you can use this server from non-US IPs 
+
+
 # Airbnb Search & Listings - MCP Bundle (MCPB)
 
 A comprehensive MCP Bundle for searching Airbnb listings with advanced filtering capabilities and detailed property information retrieval. Built as a Model Context Protocol (MCP) server packaged in the MCP Bundle (MCPB) format for easy installation and use with compatible AI applications.

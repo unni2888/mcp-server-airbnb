@@ -13,5 +13,6 @@ COPY . .
 # Build the project explicitly
 RUN npm run build
 
-# Expose the MCP server on stdio
+# Expose the MCP server on Streamable HTTP
+EXPOSE 3000
 CMD [ "node", "dist/index.js" ]
